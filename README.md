@@ -67,6 +67,7 @@ TripPulse-AI/
 ├── requirements.txt                # Daftar dependensi Python
 ├── README.md                       # Dokumentasi proyek
 └── .gitignore                      # Pengecualian file cache dan data sementara
+```
 
 ## Cara Menjalankan Aplikasi
 1. Install dependensi:
