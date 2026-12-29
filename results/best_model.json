@@ -1,0 +1,7 @@
+{
+  "Model": "GRU",
+  "Accuracy": 0.8368,
+  "Precision": 0.8038,
+  "Recall": 0.8368,
+  "F1-Score": 0.8168
+}
