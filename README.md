@@ -33,13 +33,40 @@ Model terbaik berdasarkan F1-Score adalah GRU dengan akurasi 83.68% dan F1-Score
 ![GRU Confusion Matrix](results/gru_confusion_matrix.png)
 
 ## Struktur Proyek
-- .streamlit/config.toml : Pengaturan tema tampilan Streamlit
-- data/ : Lokasi dataset tripadvisor_hotel_reviews.csv
-- models/ : Model terlatih (lstm_model.keras, gru_model.keras), tokenizer.pkl, class_names.json
-- notebooks/ : Alur kerja lengkap dari EDA hingga evaluasi (01 hingga 05)
-- results/ : Grafik training, confusion matrix, model_comparison.csv, dan best_model.json
-- app.py : Aplikasi web Streamlit
-- requirements.txt : Daftar dependensi Python
+```text
+TripPulse-AI/
+│
+├── .streamlit/
+│   └── config.toml                 # Pengaturan tema dan tampilan Streamlit
+│
+├── data/
+│   └── tripadvisor_hotel_reviews.csv  # Dataset ulasan hotel TripAdvisor
+│
+├── models/
+│   ├── class_names.json            # Pemetaan 3 kelas sentimen (Negatif, Netral, Positif)
+│   ├── tokenizer.pkl               # Tokenizer teks hasil preprocessing
+│   ├── lstm_model.keras            # Model LSTM terlatih
+│   └── gru_model.keras             # Model GRU terlatih (model terbaik)
+│
+├── notebooks/
+│   ├── 01_eda.ipynb                # Exploratory Data Analysis
+│   ├── 02_preprocessing.ipynb      # Cleaning, tokenizing, dan padding data teks
+│   ├── 03_lstm.ipynb               # Pelatihan model LSTM
+│   ├── 04_gru.ipynb                # Pelatihan model GRU
+│   └── 05_evaluation.ipynb         # Evaluasi dan perbandingan model
+│
+├── results/
+│   ├── best_model.json             # Ringkasan metrik model terbaik
+│   ├── model_comparison.csv        # Tabel perbandingan LSTM dan GRU
+│   ├── lstm_accuracy_loss.png      # Grafik training LSTM
+│   ├── gru_accuracy_loss.png       # Grafik training GRU
+│   ├── lstm_confusion_matrix.png   # Confusion matrix LSTM
+│   └── gru_confusion_matrix.png    # Confusion matrix GRU
+│
+├── app.py                          # Aplikasi web Streamlit utama
+├── requirements.txt                # Daftar dependensi Python
+├── README.md                       # Dokumentasi proyek
+└── .gitignore                      # Pengecualian file cache dan data sementara
 
 ## Cara Menjalankan Aplikasi
 1. Install dependensi:
