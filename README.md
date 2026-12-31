@@ -6,6 +6,17 @@ TripPulse AI adalah aplikasi web berbasis Deep Learning yang dirancang untuk men
 
 Aplikasi ini dikembangkan menggunakan framework Streamlit sehingga pengguna dapat memasukkan ulasan berbahasa Inggris secara langsung dan melihat hasil prediksi beserta tingkat probabilitasnya.
 
+## Akses Web Aplikasi (Demo Langsung)
+
+Aplikasi ini sudah aktif dan dapat langsung dicoba secara publik melalui browser tanpa instalasi lokal:
+
+**Buka Aplikasi:** https://trippulse-ai.streamlit.app
+
+Cara menggunakan aplikasi:
+1. Buka tautan web di atas.
+2. Masukkan teks ulasan hotel atau destinasi wisata berbahasa Inggris pada kolom input.
+3. Klik tombol Analisis Sentimen untuk melihat hasil klasifikasi beserta persentase probabilitasnya.
+
 ## Gambaran Umum Proyek
 
 Proyek ini bertujuan untuk:
